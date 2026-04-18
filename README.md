@@ -12,9 +12,10 @@
 
 ### Lisäominaisuudet (Arvosana 5)
 *   **Firebase-integraatio:** Anonyymi kirjautuminen (Auth) ja löytöjen reaaliaikainen synkronointi pilveen (Firestore).
-*   **Laajennettu tunnistus:** ML Kit tunnistaa kasvien lisäksi myös eläimet, linnut, hyönteiset ja sienet.
+*   **Löydöt kartalla:** NatureSpot-merkit (Markerit) näkyvät kartalla.
 *   **Kommentointi:** Mahdollisuus lisätä vapaamuotoisia muistiinpanoja jokaiseen luontolöytöön.
-*   **Käyttäjäprofiili:** Erillinen näkymä käyttäjän UID-tunnisteen ja koottujen elinikäisten tilastojen tarkasteluun.
+*   **Laajennettu tunnistus:** ML Kit tunnistaa kasvien lisäksi myös eläimet, linnut, hyönteiset ja sienet.
+*   **Käyttäjäprofiili:** Erillinen näkymä käyttäjätiedoille ja käyttäjäm tilastojen tarkasteluun.
 
 ## 🛠 Teknologiat
 *   **Kieli:** Kotlin
