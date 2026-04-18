@@ -10,7 +10,7 @@
 *   **Offline-first arkkitehtuuri:** Room-paikallistietokanta varmistaa toiminnan ilman verkkoyhteyttä.
 *   **Viimeistely:** Splash Screen API -tuki, adaptiiviset ikonit ja ProGuard-optimointi.
 
-### Lisäominaisuudet (Arvosana 5/5)
+### Lisäominaisuudet (Arvosana 5)
 *   **Firebase-integraatio:** Anonyymi kirjautuminen (Auth) ja löytöjen reaaliaikainen synkronointi pilveen (Firestore).
 *   **Laajennettu tunnistus:** ML Kit tunnistaa kasvien lisäksi myös eläimet, linnut, hyönteiset ja sienet.
 *   **Kommentointi:** Mahdollisuus lisätä vapaamuotoisia muistiinpanoja jokaiseen luontolöytöön.
